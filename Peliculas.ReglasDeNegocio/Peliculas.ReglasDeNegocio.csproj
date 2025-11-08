@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>    
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="9.0.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Peliculas.AlmacenDeArchivos\Peliculas.AlmacenDeArchivos.csproj" />
+    <ProjectReference Include="..\Peliculas.Core.Repository\Peliculas.Core.Repository.csproj" />
+    <ProjectReference Include="..\Peliculas.Core\Peliculas.Core.csproj" />
+    <ProjectReference Include="..\Peliculas.Repositorios.MongoDb\Peliculas.Repositorios.MongoDb.csproj" />
+  </ItemGroup>
+
+</Project>

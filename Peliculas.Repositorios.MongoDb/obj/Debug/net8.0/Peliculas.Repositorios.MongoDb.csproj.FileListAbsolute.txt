@@ -1,0 +1,16 @@
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\bin\Debug\net8.0\Peliculas.Repositorios.MongoDb.deps.json
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\bin\Debug\net8.0\Peliculas.Repositorios.MongoDb.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\bin\Debug\net8.0\Peliculas.Repositorios.MongoDb.pdb
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\bin\Debug\net8.0\Peliculas.Core.Repository.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\bin\Debug\net8.0\Peliculas.Core.Repository.pdb
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\obj\Debug\net8.0\Peliculas.Repositorios.MongoDb.csproj.AssemblyReference.cache
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\obj\Debug\net8.0\Peliculas.Repositorios.MongoDb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\obj\Debug\net8.0\Peliculas.Repositorios.MongoDb.AssemblyInfoInputs.cache
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\obj\Debug\net8.0\Peliculas.Repositorios.MongoDb.AssemblyInfo.cs
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\obj\Debug\net8.0\Peliculas.Repositorios.MongoDb.csproj.CoreCompileInputs.cache
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\obj\Debug\net8.0\Peliculas.Repositorios.MongoDb.sourcelink.json
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\obj\Debug\net8.0\Pelicula.235C315D.Up2Date
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\obj\Debug\net8.0\Peliculas.Repositorios.MongoDb.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\obj\Debug\net8.0\refint\Peliculas.Repositorios.MongoDb.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\obj\Debug\net8.0\Peliculas.Repositorios.MongoDb.pdb
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.MongoDb\obj\Debug\net8.0\ref\Peliculas.Repositorios.MongoDb.dll

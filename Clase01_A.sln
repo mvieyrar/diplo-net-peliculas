@@ -1,0 +1,111 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1 Presentacion", "1 Presentacion", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2 Reglas de Negocio", "2 Reglas de Negocio", "{3935DDDF-7539-4DF8-BF73-C8ACDCCD3ADC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4 Pesistencia", "4 Pesistencia", "{7ACE6B25-4922-42ED-9422-0254395E3AEC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		readme.md = readme.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3 Core", "3 Core", "{7B217ADA-D416-4407-9B53-121732ABD48D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas.Presentacion.Api", "Peliculas.Presentacion.Api\Peliculas.Presentacion.Api.csproj", "{BE0FE8F9-48C9-417A-AE86-B94368B17EA0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas.ReglasDeNegocio", "Peliculas.ReglasDeNegocio\Peliculas.ReglasDeNegocio.csproj", "{CCC0EB69-BEE3-437A-92A5-FC41EC65CBC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas.Core", "Peliculas.Core\Peliculas.Core.csproj", "{8A906ACE-5802-4B8C-9F1D-B1AFA45020D2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas.Core.Repository", "Peliculas.Core.Repository\Peliculas.Core.Repository.csproj", "{BED33D24-7697-4A9E-87CB-688576818DED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas.AlmacenDeArchivos.Local", "Peliculas.AlmacenDeArchivos.Local\Peliculas.AlmacenDeArchivos.Local.csproj", "{C7005948-A1FF-442A-B038-BCA7761AE162}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas.Repositorios.Dapper", "Peliculas.Repositorios.Dapper\Peliculas.Repositorios.Dapper.csproj", "{D845DC44-DEC9-4F93-A624-22D50C16C372}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas.Presentacion.Winforms", "Peliculas.Presentacion.Winforms\Peliculas.Presentacion.Winforms.csproj", "{7E881FE3-9CA1-4212-9E9B-40C3680FB6BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas.Repositorios.Sql", "Peliculas.Repositorios.Sql\Peliculas.Repositorios.Sql.csproj", "{D7EB40F7-2695-3CC7-07EE-3C5C5269F7C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas.AlmacenDeArchivos", "Peliculas.AlmacenDeArchivos\Peliculas.AlmacenDeArchivos.csproj", "{FEAAA63F-5B94-4875-9A76-25BC84287645}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas.Repositorios.MongoDb", "Peliculas.Repositorios.MongoDb\Peliculas.Repositorios.MongoDb.csproj", "{DC4D37FB-D469-66FE-61C6-60ACADB6BEC9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas.Presentacion.Mvc", "Peliculas.Presentacion.Mvc\Peliculas.Presentacion.Mvc.csproj", "{CE82FC87-6BF6-4F11-9DE6-E855B30C8893}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BE0FE8F9-48C9-417A-AE86-B94368B17EA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE0FE8F9-48C9-417A-AE86-B94368B17EA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE0FE8F9-48C9-417A-AE86-B94368B17EA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE0FE8F9-48C9-417A-AE86-B94368B17EA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CCC0EB69-BEE3-437A-92A5-FC41EC65CBC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCC0EB69-BEE3-437A-92A5-FC41EC65CBC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCC0EB69-BEE3-437A-92A5-FC41EC65CBC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCC0EB69-BEE3-437A-92A5-FC41EC65CBC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A906ACE-5802-4B8C-9F1D-B1AFA45020D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A906ACE-5802-4B8C-9F1D-B1AFA45020D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A906ACE-5802-4B8C-9F1D-B1AFA45020D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A906ACE-5802-4B8C-9F1D-B1AFA45020D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BED33D24-7697-4A9E-87CB-688576818DED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BED33D24-7697-4A9E-87CB-688576818DED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BED33D24-7697-4A9E-87CB-688576818DED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BED33D24-7697-4A9E-87CB-688576818DED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7005948-A1FF-442A-B038-BCA7761AE162}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7005948-A1FF-442A-B038-BCA7761AE162}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7005948-A1FF-442A-B038-BCA7761AE162}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7005948-A1FF-442A-B038-BCA7761AE162}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D845DC44-DEC9-4F93-A624-22D50C16C372}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D845DC44-DEC9-4F93-A624-22D50C16C372}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D845DC44-DEC9-4F93-A624-22D50C16C372}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D845DC44-DEC9-4F93-A624-22D50C16C372}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E881FE3-9CA1-4212-9E9B-40C3680FB6BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E881FE3-9CA1-4212-9E9B-40C3680FB6BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E881FE3-9CA1-4212-9E9B-40C3680FB6BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E881FE3-9CA1-4212-9E9B-40C3680FB6BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D7EB40F7-2695-3CC7-07EE-3C5C5269F7C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7EB40F7-2695-3CC7-07EE-3C5C5269F7C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7EB40F7-2695-3CC7-07EE-3C5C5269F7C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7EB40F7-2695-3CC7-07EE-3C5C5269F7C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FEAAA63F-5B94-4875-9A76-25BC84287645}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEAAA63F-5B94-4875-9A76-25BC84287645}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEAAA63F-5B94-4875-9A76-25BC84287645}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEAAA63F-5B94-4875-9A76-25BC84287645}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC4D37FB-D469-66FE-61C6-60ACADB6BEC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC4D37FB-D469-66FE-61C6-60ACADB6BEC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC4D37FB-D469-66FE-61C6-60ACADB6BEC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC4D37FB-D469-66FE-61C6-60ACADB6BEC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE82FC87-6BF6-4F11-9DE6-E855B30C8893}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE82FC87-6BF6-4F11-9DE6-E855B30C8893}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE82FC87-6BF6-4F11-9DE6-E855B30C8893}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE82FC87-6BF6-4F11-9DE6-E855B30C8893}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BE0FE8F9-48C9-417A-AE86-B94368B17EA0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{CCC0EB69-BEE3-437A-92A5-FC41EC65CBC4} = {3935DDDF-7539-4DF8-BF73-C8ACDCCD3ADC}
+		{8A906ACE-5802-4B8C-9F1D-B1AFA45020D2} = {7B217ADA-D416-4407-9B53-121732ABD48D}
+		{BED33D24-7697-4A9E-87CB-688576818DED} = {7B217ADA-D416-4407-9B53-121732ABD48D}
+		{C7005948-A1FF-442A-B038-BCA7761AE162} = {7ACE6B25-4922-42ED-9422-0254395E3AEC}
+		{D845DC44-DEC9-4F93-A624-22D50C16C372} = {7ACE6B25-4922-42ED-9422-0254395E3AEC}
+		{7E881FE3-9CA1-4212-9E9B-40C3680FB6BE} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{D7EB40F7-2695-3CC7-07EE-3C5C5269F7C1} = {7ACE6B25-4922-42ED-9422-0254395E3AEC}
+		{FEAAA63F-5B94-4875-9A76-25BC84287645} = {7ACE6B25-4922-42ED-9422-0254395E3AEC}
+		{DC4D37FB-D469-66FE-61C6-60ACADB6BEC9} = {7ACE6B25-4922-42ED-9422-0254395E3AEC}
+		{CE82FC87-6BF6-4F11-9DE6-E855B30C8893} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DAE4F1FD-1DB1-42D6-988E-B6E646963A8E}
+	EndGlobalSection
+EndGlobal

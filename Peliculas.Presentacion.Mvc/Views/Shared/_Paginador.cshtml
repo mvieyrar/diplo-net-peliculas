@@ -1,0 +1,42 @@
+﻿@using Peliculas.Core.Dtos
+@model Peliculas.Core.Dtos.PaginadorDto<PeliculaDto>
+
+@if (Model.TotalPaginas > 1)
+{
+    <nav aria-label="Paginador">
+        <ul class="pagination">
+
+            @if (Model.PaginaActual != 1)
+            {
+                <!-- Botón Anterior -->
+                <li class="@(Model.PaginaActual == 1 ? "disabled" : "")">
+                    <a href="?PaginaActual=@(Model.PaginaActual - 1)" aria-label="Anterior">
+                        <span aria-hidden="true">&laquo;</span>
+                    </a>
+                </li>
+            }
+
+            <!-- Números de páginas -->
+            @for (int i = 1; i <= Model.TotalPaginas; i++)
+            {
+                @if (i != Model.PaginaActual)
+                {
+                    <li class="@(i == Model.PaginaActual ? "active" : "")">
+                        <a href="?PaginaActual=@i">@i</a>
+                    </li>
+                }
+            }
+
+            @if (Model.PaginaActual != Model.TotalPaginas)
+            {
+                <!-- Botón Siguiente -->
+                <li class="@(Model.PaginaActual == Model.TotalPaginas ? "disabled" : "")">
+                    <a href="?PaginaActual=@(Model.PaginaActual + 1)" aria-label="Siguiente">
+                        <span aria-hidden="true">&raquo;</span>
+                    </a>
+                </li>
+            }
+        </ul>
+    </nav>
+}
+

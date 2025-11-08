@@ -1,0 +1,16 @@
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\bin\Debug\net8.0\Peliculas.AlmacenDeArchivos.deps.json
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\bin\Debug\net8.0\Peliculas.AlmacenDeArchivos.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\bin\Debug\net8.0\Peliculas.AlmacenDeArchivos.pdb
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\bin\Debug\net8.0\Peliculas.Core.Repository.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\bin\Debug\net8.0\Peliculas.Core.Repository.pdb
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\obj\Debug\net8.0\Peliculas.AlmacenDeArchivos.csproj.AssemblyReference.cache
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\obj\Debug\net8.0\Peliculas.AlmacenDeArchivos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\obj\Debug\net8.0\Peliculas.AlmacenDeArchivos.AssemblyInfoInputs.cache
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\obj\Debug\net8.0\Peliculas.AlmacenDeArchivos.AssemblyInfo.cs
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\obj\Debug\net8.0\Peliculas.AlmacenDeArchivos.csproj.CoreCompileInputs.cache
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\obj\Debug\net8.0\Peliculas.AlmacenDeArchivos.sourcelink.json
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\obj\Debug\net8.0\Pelicula.67F30AD0.Up2Date
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\obj\Debug\net8.0\Peliculas.AlmacenDeArchivos.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\obj\Debug\net8.0\refint\Peliculas.AlmacenDeArchivos.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\obj\Debug\net8.0\Peliculas.AlmacenDeArchivos.pdb
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.AlmacenDeArchivos\obj\Debug\net8.0\ref\Peliculas.AlmacenDeArchivos.dll

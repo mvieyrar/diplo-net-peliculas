@@ -1,0 +1,13 @@
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\bin\Debug\net8.0\Peliculas.Core.deps.json
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\bin\Debug\net8.0\Peliculas.Core.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\bin\Debug\net8.0\Peliculas.Core.pdb
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\obj\Debug\net8.0\Peliculas.Core.csproj.AssemblyReference.cache
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\obj\Debug\net8.0\Peliculas.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\obj\Debug\net8.0\Peliculas.Core.AssemblyInfoInputs.cache
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\obj\Debug\net8.0\Peliculas.Core.AssemblyInfo.cs
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\obj\Debug\net8.0\Peliculas.Core.csproj.CoreCompileInputs.cache
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\obj\Debug\net8.0\Peliculas.Core.sourcelink.json
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\obj\Debug\net8.0\Peliculas.Core.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\obj\Debug\net8.0\refint\Peliculas.Core.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\obj\Debug\net8.0\Peliculas.Core.pdb
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Core\obj\Debug\net8.0\ref\Peliculas.Core.dll

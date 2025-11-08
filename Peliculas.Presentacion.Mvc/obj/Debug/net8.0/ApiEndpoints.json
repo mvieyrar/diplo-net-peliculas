@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "Peliculas.Presentacion.Mvc.Controllers.Api.PeliculasController",
+    "Method": "ObtenerImagenAsync",
+    "RelativePath": "api/Peliculas/{idEncodedkey}/Imagenes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idEncodedkey",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

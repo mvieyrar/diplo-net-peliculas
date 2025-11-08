@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "tFhc7Fx4bcY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\aleviemk\\source\\repos\\EstructuraPeliculas\\Peliculas.Presentacion.Winforms\\Peliculas.Presentacion.Winforms.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aleviemk\\.nuget\\packages\\microsoft.aspnetcore.http.features\\5.0.17\\microsoft.aspnetcore.http.features.5.0.17.nupkg.sha512",
+    "C:\\Users\\aleviemk\\.nuget\\packages\\microsoft.extensions.primitives\\5.0.1\\microsoft.extensions.primitives.5.0.1.nupkg.sha512",
+    "C:\\Users\\aleviemk\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\aleviemk\\.nuget\\packages\\system.io.pipelines\\5.0.2\\system.io.pipelines.5.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

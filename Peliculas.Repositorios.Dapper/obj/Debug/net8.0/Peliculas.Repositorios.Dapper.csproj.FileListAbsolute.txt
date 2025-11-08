@@ -1,0 +1,12 @@
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\bin\Debug\net8.0\Peliculas.Repositorios.Dapper.deps.json
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\bin\Debug\net8.0\Peliculas.Repositorios.Dapper.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\bin\Debug\net8.0\Peliculas.Repositorios.Dapper.pdb
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\obj\Debug\net8.0\Peliculas.Repositorios.Dapper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\obj\Debug\net8.0\Peliculas.Repositorios.Dapper.AssemblyInfoInputs.cache
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\obj\Debug\net8.0\Peliculas.Repositorios.Dapper.AssemblyInfo.cs
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\obj\Debug\net8.0\Peliculas.Repositorios.Dapper.csproj.CoreCompileInputs.cache
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\obj\Debug\net8.0\Peliculas.Repositorios.Dapper.sourcelink.json
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\obj\Debug\net8.0\Peliculas.Repositorios.Dapper.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\obj\Debug\net8.0\refint\Peliculas.Repositorios.Dapper.dll
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\obj\Debug\net8.0\Peliculas.Repositorios.Dapper.pdb
+C:\Users\aleviemk\source\repos\EstructuraPeliculas\Peliculas.Repositorios.Dapper\obj\Debug\net8.0\ref\Peliculas.Repositorios.Dapper.dll

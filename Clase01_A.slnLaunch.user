@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "Peliculas.Presentacion.Api\\Peliculas.Presentacion.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Peliculas.Presentacion.Winforms\\Peliculas.Presentacion.Winforms.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
